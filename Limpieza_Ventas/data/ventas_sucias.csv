@@ -1,0 +1,9 @@
+ID_Transaccion,Fecha_Venta,Cliente,Monto_ARS,Estado_Envio
+1001,2026-08-01, Simon J.,$450.000,Entregado
+1002,02/08/2026,maria sandez ,320000,Pendiente
+1002,02/08/2026,maria sandez ,320000,Pendiente
+1004,2026-08-03,Carlos G.,ars 150000,entregado
+1005,04-08-2026,Ana M.,$ 95.000,PENDIENTE
+1006,,Lucas T.,680000,Entregado
+1007,2026/08/06,  Simon J.,450000,Entregado
+1008,2026-08-07,Juan P.,,Cancelado

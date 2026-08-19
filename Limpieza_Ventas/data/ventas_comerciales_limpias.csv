@@ -1,0 +1,8 @@
+ID_Transaccion,Fecha_Venta,Cliente,Monto_ARS,Estado_Envio
+1001,2026-08-01,Simon J.,450000.0,Entregado
+1002,2026-08-17,Maria Sandez,320000.0,Pendiente
+1004,2026-08-03,Carlos G.,150000.0,Entregado
+1005,2026-08-17,Ana M.,95000.0,Pendiente
+1006,2026-08-17,Lucas T.,680000.0,Entregado
+1007,2026-08-17,Simon J.,450000.0,Entregado
+1008,2026-08-07,Juan P.,385000.0,Cancelado
